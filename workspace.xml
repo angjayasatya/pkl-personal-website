@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0500f3ed-4fee-4344-8985-7a7121b418a7" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" synchronizationState="SYNCHRONIZE">
+    <execution>
+      <executable path="C:\laragon\bin\composer\composer.bat" />
+    </execution>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="19" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+        <option value="PHP File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.idea" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000000050981" />
+      <entry key="S2" value="1.0042997880736138" />
+      <entry key="S5" value="1.1707284657223698" />
+      <entry key="S10" value="1.5845260853828655" />
+      <entry key="S30" value="2.550713160464772" />
+      <entry key="S60" value="3.9780613824344817" />
+      <entry key="M2" value="6.409692276718902" />
+      <entry key="M5" value="10.419385490955966" />
+      <entry key="M10" value="16.83078369674366" />
+      <entry key="M15" value="26.075527846070887" />
+      <entry key="M30" value="62.74858193109534" />
+      <entry key="H1" value="137.81406513906094" />
+      <entry key="H2" value="267.384184640078" />
+      <entry key="H4" value="436.2832282593869" />
+      <entry key="D1" value="740.6990524076281" />
+      <entry key="W1" value="821.4042379223044" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.3994269449164593E-44" />
+      <entry key="MS500" value="1.6950794012865638E-9" />
+      <entry key="S2" value="0.006421046799714869" />
+      <entry key="S5" value="0.140017161137757" />
+      <entry key="S10" value="0.44975878855153995" />
+      <entry key="S30" value="1.1705750763246516" />
+      <entry key="S60" value="1.6349134378746857" />
+      <entry key="M2" value="2.0891452238071526" />
+      <entry key="M5" value="2.565675807062154" />
+      <entry key="M10" value="2.9207761681381537" />
+      <entry key="M15" value="3.2835856315138754" />
+      <entry key="M30" value="4.59814700726939" />
+      <entry key="H1" value="6.898931858241927" />
+      <entry key="H2" value="9.942859253147212" />
+      <entry key="H4" value="13.086261563885277" />
+      <entry key="D1" value="17.712766000082986" />
+      <entry key="W1" value="18.806611506245513" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.3257763624119559E-4" />
+      <entry key="MS500" value="0.18763488757318839" />
+      <entry key="S2" value="0.6666498515176712" />
+      <entry key="S5" value="1.134458376435161" />
+      <entry key="S10" value="1.9179893412910354" />
+      <entry key="S30" value="3.6567076352519976" />
+      <entry key="S60" value="5.563318168387653" />
+      <entry key="M2" value="8.462633764924545" />
+      <entry key="M5" value="12.964390066580508" />
+      <entry key="M10" value="19.7371714530678" />
+      <entry key="M15" value="29.346341692510084" />
+      <entry key="M30" value="67.3343684074773" />
+      <entry key="H1" value="144.70133952760784" />
+      <entry key="H2" value="277.31752556989073" />
+      <entry key="H4" value="449.36274963830675" />
+      <entry key="D1" value="758.4101712321244" />
+      <entry key="W1" value="840.210595398947" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP 8.3" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NEVUaqy0x8tEGis29jkPGvvLM3" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/laragon/www/web-personal-branding/assets/images",
+    "list.type.of.created.stylesheet": "CSS",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.webide.settings.project.settings.php.composer",
+    "to.speed.mode.migration.done": "true"
+  },
+  "keyToStringList": {
+    "GitStage.ChangesTree.GroupingKeys": [
+      "directory",
+      "module",
+      "repository"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\laragon\www\web-personal-branding\assets\images" />
+      <recent name="C:\laragon\www\web-personal-branding\assets\videos" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\laragon\www\web-personal-branding" />
+      <recent name="C:\laragon\www\web-personal-branding\.junie\assets" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PS-262.8665.325" />
+        <option value="bundled-php-predefined-a98d8de5180a-ff90ddd8021d-com.jetbrains.php.sharedIndexes-PS-262.8665.325" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0500f3ed-4fee-4344-8985-7a7121b418a7" name="Changes" comment="" />
+      <created>1796812229646</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796812229646</updated>
+      <workItem from="1796812230654" duration="10469000" />
+      <workItem from="1796888405460" duration="13140000" />
+      <workItem from="1796905510642" duration="8483000" />
+      <workItem from="1796961287491" duration="620000" />
+      <workItem from="1796962294115" duration="56000" />
+      <workItem from="1796986402862" duration="4222000" />
+      <workItem from="1797056677850" duration="1239000" />
+      <workItem from="1797167010716" duration="3204000" />
+      <workItem from="1797217240581" duration="608000" />
+      <workItem from="1797233413055" duration="4445000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
